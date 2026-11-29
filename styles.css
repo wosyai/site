@@ -118,6 +118,7 @@ h1 span { color:var(--accent); }
   .masthead nav { gap:.75rem; font-size:.81rem; }
   .desktop-nav { display:none; }
   .hero { grid-template-columns:minmax(0,1fr); gap:1.02rem; padding-top:2.45rem; }
+  .hero::before { inset:0; }
   .hero h1 { font-size:clamp(2.58rem,10vw,3.7rem); }
   .lede { margin-top:1rem; }
   .hero-detail { margin-top:.65rem; }
