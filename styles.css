@@ -74,3 +74,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:2px solid
  .board-section { padding-block:3.5rem; }
 }
 .install-command { padding: .8rem; overflow:auto; background:#0c110d; border-radius:8px; border:1px solid #30392f; color:#d1dfbc; font-size:.8rem; line-height:1.6; margin: .8rem 0; }
+.proof-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.45fr);align-items:center;gap:1rem;margin-top:1rem;}
+.proof-layout .profile-proof { margin-top:0; }
+.proof-woby { margin:0;position:relative; }
+.proof-woby img { width:min(100%,17rem);margin-inline:auto; }
+.proof-woby figcaption { position:absolute;bottom:0;right:0;font-size:clamp(1rem,2.5vw,1.55rem); }
+@media(max-width:720px){.proof-layout { grid-template-columns:minmax(0,1fr); }.proof-woby { display:none; }}

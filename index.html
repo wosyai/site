@@ -44,11 +44,11 @@ i32 result = add_one(41);
   <p class="eyebrow">01 / THE LANGUAGE</p>
   <div class="board-intro"><h2 id="language-title">Make it <span class="yellow">explicit.</span></h2><p>Put types, ownership, and the rules your program must follow where people and agents can read them: in the code.</p></div>
   <div class="board-cards">
-    <article><span>01</span><h3>Memory safety</h3><p>Ownership and borrowing make it clear who controls a value and when a reference may be used.</p><a href="https://github.com/wosyai/spec">Read the language spec ↗</a></article>
-    <article><span>02</span><h3>Proofs in the source</h3><p>State an invariant with <code>require</code>. Symbolic analysis reasons about the possible states; a written proof can supply a missing step.</p><a href="https://github.com/wosyai/spec">Explore the proof model ↗</a></article>
+    <article><span>01</span><h3>Memory safety</h3><p>Ownership and borrowing make it clear who controls a value and when a reference may be used.</p><a href="https://github.com/wosyai/lang">Read the compiler source ↗</a></article>
+    <article><span>02</span><h3>Proofs in the source</h3><p>State an invariant with <code>require</code>. Symbolic analysis reasons about the possible states; a written proof can supply a missing step.</p><a href="#proof-example">Read an invariant ↓</a></article>
     <article><span>03</span><h3>Compiled output</h3><p>Build native executables or WebAssembly from the same language. The games below run in the browser.</p><a href="#games">See the code in action ↓</a></article>
   </div>
-  <div class="board-code profile-proof"><div class="terminal-header"><span>invariant.w</span><span class="terminal-language">WOSY</span></div>
+  <div class="proof-layout"><div class="board-code profile-proof" id="proof-example"><div class="terminal-header"><span>invariant.w</span><span class="terminal-language">WOSY</span></div>
 <pre><code data-highlight>%%start
 u8 answer = 7;
 core.require(answer == 7, {
@@ -57,7 +57,7 @@ core.require(answer == 7, {
     .code = 1;
     .files = [];
 });
-%%end</code></pre><p>The requirement names what to establish, not an extra path to execute.</p></div>
+%%end</code></pre><p>The requirement names what to establish, not an extra path to execute.</p></div><figure class="proof-woby"><img src="assets/woby-chalk.png" width="1344" height="1168" loading="lazy" alt="Woby holding a piece of chalk"><figcaption class="chalk-note">show your work.</figcaption></figure></div>
 </section>
 <section class="library-band" id="games" aria-labelledby="games-title"><div class="wrap board-section">
   <p class="eyebrow">02 / BUILT WITH WOSY</p>
@@ -92,7 +92,7 @@ wosy --help</code></pre>
 <span class="tok-function">wosy</span> run app <span class="tok-operator">--profile</span> dev</code></pre><p>Run <code>init</code> in an empty folder named in snake_case, for example <code>hello_wosy</code>. Use <code>build</code> again after source changes. <span role="status" id="copy-status"></span></p></div></div>
   <details class="toolchain"><summary>Which tools do I need?</summary><dl><dt>Project dependencies</dt><dd>Git for Git-based dependencies.</dd><dt>Native builds</dt><dd>Use the compiler and linker required by your project’s builder.</dd><dt>WebAssembly</dt><dd>A browser for browser-targeted WASM. For targets that run with WASI, use the runtime configured by the project, such as Wasmtime.</dd></dl></details>
 </section>
-<section class="wrap join-section" aria-labelledby="join-title"><div class="join-box"><div class="join-copy"><p class="eyebrow">OPEN SOURCE · APACHE 2.0</p><h2 id="join-title">Build with <span class="yellow">Wosy.</span></h2><p>Read the compiler and the spec. Bring a program with a rule worth proving.</p><div class="join-actions"><a class="button button-primary" href="https://github.com/wosyai/lang">Compiler ↗</a><a class="button button-secondary" href="https://github.com/wosyai/spec">Specification ↗</a></div></div><div class="join-art"><span class="chalk-note">room for you, too.</span><img src="assets/woby-wave.png" width="1344" height="1168" loading="lazy" alt="Woby waving hello"></div></div></section>
+<section class="wrap join-section" aria-labelledby="join-title"><div class="join-box"><div class="join-copy"><p class="eyebrow">OPEN SOURCE · APACHE 2.0</p><h2 id="join-title">Build with <span class="yellow">Wosy.</span></h2><p>Read the compiler. Bring a program with a rule worth proving.</p><div class="join-actions"><a class="button button-primary" href="https://github.com/wosyai/lang">Compiler ↗</a><a class="button button-secondary" href="#language">Language</a></div></div><div class="join-art"><span class="chalk-note">room for you, too.</span><img src="assets/woby-wave.png" width="1344" height="1168" loading="lazy" alt="Woby waving hello"></div></div></section>
 </main>
-<footer class="wrap site-footer"><a href="./" class="brand" aria-label="Wosy home"><span class="wordmark" aria-hidden="true">.w</span> wosy</a><p>A programming language for agents.</p><div><a href="https://github.com/wosyai/lang">GitHub ↗</a><a href="https://github.com/wosyai/spec">Spec ↗</a></div></footer>
+<footer class="wrap site-footer"><a href="./" class="brand" aria-label="Wosy home"><span class="wordmark" aria-hidden="true">.w</span> wosy</a><p>A programming language for agents.</p><div><a href="https://github.com/wosyai/lang">GitHub ↗</a><a href="#language">Language</a></div></footer>
 </body></html>
